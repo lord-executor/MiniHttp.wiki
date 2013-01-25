@@ -21,6 +21,7 @@ Suffice it to say, that after about half a day of searching, I still hadn't foun
 TODO
 
 ### Using the Server
+[Command Line Reference](wiki/Command-Line-Reference)
 TODO
 
 ### Extending the Server
