@@ -29,6 +29,8 @@ TODO
 
 ## Downloads
 Binary releases are provided through a Dropbox account
-* [Latest stable version](https://www.dropbox.com/s/6l709oyhd9ligvm/MiniHttp-0.5.5.7z) (v 0.5.5)
+* [Latest stable version - Windows build](https://www.dropbox.com/s/q57v90uztza4kgd/MiniHttp-0.8.2-win.7z) (v 0.8.2)
+* [Latest stable version - Mono build](https://www.dropbox.com/s/litgbxg8cyfey92/MiniHttp-0.8.2-mono.7z) (v 0.8.2)
 * [All releases](https://www.dropbox.com/sh/vnx55yek7umlrya/A6NM1v_a7a)
+
 [Release Notes / Change Log](wiki/Release-Notes)
